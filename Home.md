@@ -2,6 +2,12 @@ Welcome to the ForthBuilder wiki!
 
 This is a school project (of sorts) -- I'm building a Forth implementation for the LC-3 (since that happens to be the simple architecture we're studying in my class). I got sick and tired of hand-coding assembly without Macros, so this is a compiler of sorts for a Forth system.
 
+I'm following along with these tutorials:
+http://www.annexia.org/_file/jonesforth.s.txt
+http://www.annexia.org/_file/jonesforth.f.txt
+
+The principles work, but virtually none of the assembly code applies to the LC-3.
+
 The goal will be to have the following flow:
 
 1. Builder loads the base template file (written in assembly), which indicates where to put the primitives and dictionary
@@ -10,7 +16,7 @@ The goal will be to have the following flow:
 4. Builder loads and parses a .forth file that contains a list of default colon-definitions written in Forth
 5. Builder creates a starting dictionary including both primitives and initial colon-definitions, and inserts it into the template
 
-Right now, step 4 is done. Most of the basic framework for the template is built, but not committed.
+Right now, step 4 is done, and steps 1, 2 and 3 and 5 are partially complete.
 
 Next steps:
 * Define (or find) a markup system that will work for the primitives.
