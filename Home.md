@@ -11,12 +11,11 @@ The principles work, but virtually none of the assembly code applies to the LC-3
 The goal will be to have the following flow:
 
 1. Builder loads the base template file (written in assembly), which indicates where to put the primitives and dictionary
-2. Builder loads and parses a file that contains the primitives, defined with simple markup and assembly
-3. Builder puts the primitives (the actual assembly code) into the template file
-4. Builder loads and parses a .forth file that contains a list of default colon-definitions written in Forth
-5. Builder creates a starting dictionary including both primitives and initial colon-definitions, and inserts it into the template
+2. Builder loads and parses a file that contains both the primitives (using compiler directives) and Forth colon-definitions.
+3. Builder puts the primitives (the actual assembly code) into the template file.
+4. Builder creates a starting dictionary including both primitives and colon-definitions, and inserts it into the template
 
-Right now, step 4 is done, and steps 1, 2 and 3 and 5 are partially complete.
+Right now primitives work on a basic level.
 
 Next steps:
 * Have the parser handle assembly code inserted in the #primitive directives.
