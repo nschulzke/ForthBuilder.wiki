@@ -19,8 +19,8 @@ The goal will be to have the following flow:
 Right now, step 4 is done, and steps 1, 2 and 3 and 5 are partially complete.
 
 Next steps:
-* Define (or find) a markup system that will work for the primitives.
-* Build a parser for the assembly+markup
-* Adapt the LC-3 assembly compiler I already built for Forth (not committed) to the new framework (it used JSR extensively instead of a true Forth dictionary, so that will be the biggest change).
+* Have the parser handle assembly code inserted in the #primitive directives.
+* Make a component that compiles code from the primitives and inserts it at a specific point in the template file.
+* Expand the Dictionary class to properly insert the definitions of user-defined words (not primitives).
 
 I'm going to try to isolate all the compiling to a limited scope, so that it can more easily be adapted to other assemblers. I'll plan on having all the components represent the structures of the Forth implementation, with a single object that takes them all and puts out assembly code.
