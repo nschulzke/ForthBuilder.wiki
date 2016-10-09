@@ -3,8 +3,8 @@ Welcome to the ForthBuilder wiki!
 This is a school project (of sorts) -- I'm building a Forth implementation for the LC-3 (since that happens to be the simple architecture we're studying in my class). I got sick and tired of hand-coding assembly without Macros, so this is a compiler of sorts for a Forth system.
 
 I'm following along with these tutorials:
-http://www.annexia.org/_file/jonesforth.s.txt
-http://www.annexia.org/_file/jonesforth.f.txt
+* http://www.annexia.org/_file/jonesforth.s.txt
+* http://www.annexia.org/_file/jonesforth.f.txt
 
 The principles work, but virtually none of the assembly code applies to the LC-3.
 
